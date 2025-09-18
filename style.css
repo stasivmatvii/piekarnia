@@ -1,0 +1,86 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: linear-gradient(to bottom, Teal, AliceBlue);
+    color: white;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.navi {
+    display: flex;
+    width: 100%;
+}
+
+.navi a {
+    flex: 1;
+    text-align: center;
+    font-size: xx-large;
+    color: white;
+    padding: 15px;
+}
+
+img {
+    width: 100%;
+    justify-content: center;
+    margin-top: 100px;
+    display: block;
+    position: relative;
+}
+
+#div1 h1, p, h4 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+#div1 {
+    width: 70%;
+    position: absolute;
+    top: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(160, 82, 45, 0.6);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding: 10px;
+}
+
+#div2 {
+    width: 70%;
+    margin: 0 auto;
+    background-color: SandyBrown;
+    padding: 10px;
+    margin-top: 7.5px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 440px - 60px);
+}
+
+table {
+    width: 100%;
+    border-spacing: 0;
+    background-color: sienna;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 5px;
+    text-align: center;
+    border: 1px solid SandyBrown;
+    background-color: Sienna;
+}
+
+footer {
+    width: 100%;
+    background-color: sienna;
+    padding: 20px;
+    text-align: center;
+}
